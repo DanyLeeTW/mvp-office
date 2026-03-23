@@ -1,8 +1,13 @@
 {
   "inspired_by": "wangziqi06/724-office",
   "project_name": "7/24 Office",
-  "description": "Agentic task dashboard — give it a goal, watch it break tasks into steps and execute them with tool calls. Live streaming agent scratchpad with three-layer memory visualization.",
-  "tech_stack": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "description": "Agentic task dashboard \u2014 give it a goal, watch it break tasks into steps and execute them with tool calls. Live streaming agent scratchpad with three-layer memory visualization.",
+  "tech_stack": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
   "build_date": "2026-03-22",
   "build_time_hours": 0.5,
   "status": "complete",
@@ -19,5 +24,5 @@
     "Responsive status bar with live metrics"
   ],
   "live_url": "https://mvp.trollefsen.com/2026-03-22-724office/",
-  "github_url": ""
+  "github_url": "https://github.com/sys-fairy-eve/nightly-mvp-2026-03-22-724office"
 }
